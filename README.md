@@ -18,9 +18,7 @@
 
 ## 02. Skills
 
-| Python | C | C++ | PyTorch |
-|:--:|:--:|:--:|:--:|
-| ML | SQL | Probability | OOPS |
+Python &nbsp;•&nbsp; C &nbsp;•&nbsp; C++ &nbsp;•&nbsp; PyTorch &nbsp;•&nbsp; ML &nbsp;•&nbsp; SQL &nbsp;•&nbsp; Probability &nbsp;•&nbsp; OOPS
 
 <p align="right">
   <img src="assets/shaka-palette.svg" width="220" alt="Shaka palette: #020001, #001c4b, #8cbeea, #9eb291 and #ae9068" />

@@ -1,7 +1,3 @@
-<p align="left">
-  <img src="assets/shaka-header.jpg" width="100%" alt="Shaka botanical pattern in navy, blue, sage and sand" />
-</p>
-
 <h1>𝐃𝐡𝐚𝐫𝐯𝐢𝐤 𝐉𝐚𝐥𝐚𝐤𝐚𝐦</h1>
 
 ---
